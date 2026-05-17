@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "диплом", "диплом\диплом.csproj", "{6985424F-0D1A-4477-9683-E07307AFFE2F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6985424F-0D1A-4477-9683-E07307AFFE2F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6985424F-0D1A-4477-9683-E07307AFFE2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6985424F-0D1A-4477-9683-E07307AFFE2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6985424F-0D1A-4477-9683-E07307AFFE2F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D2E20A9B-406F-4EB1-BC95-99B4FD19F151}
+	EndGlobalSection
+EndGlobal
